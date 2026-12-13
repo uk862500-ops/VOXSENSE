@@ -1,0 +1,25 @@
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Private credentials
+.streamlit/secrets.toml
+.env
+
+# Dataset and temporary files
+dataset/
+*.zip
+*.wav
+*.tmp
+*.log
+.ipynb_checkpoints/
+
+# Generated feature data
+*.npz
+
+# Windows files
+Thumbs.db
+.DS_Store
+models/*.keras
